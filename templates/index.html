@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Garden Palembang</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+
+  {% include "includes/header.html" %}
+
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1>Smart Garden Palembang</h1>
+      <p>Menghubungkan alam dan teknologi dengan API kebun pintar.</p>
+      <a href="#services" class="cta-button">Pelajari Layanan</a>
+    </div>
+  </section>
+
+  <main>
+    <section class="about-section" id="about">
+      <div class="container">
+        <h2>Tentang Kami</h2>
+        <p>
+          Kami adalah penyedia teknologi berbasis IoT di Palembang, fokus pada pengembangan API untuk sistem kebun pintar.
+          Misi kami adalah mendukung urban farming, pertanian mandiri, dan solusi monitoring tanaman otomatis.
+        </p>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="container">
+        <h2>Layanan Kami</h2>
+        <div class="service-cards">
+          <div class="card">
+            <h3>API Sensor Tanaman</h3>
+            <p>Monitoring kelembaban, suhu, dan cahaya secara real-time.</p>
+          </div>
+          <div class="card">
+            <h3>Otomasi Penyiraman</h3>
+            <p>Kontrol otomatis pompa air berdasarkan data sensor.</p>
+          </div>
+          <div class="card">
+            <h3>Dashboard Monitoring</h3>
+            <p>Integrasi dashboard untuk memantau kondisi kebun Anda.</p>
+          </div>
+          <div class="card">
+            <h3>Notifikasi Webhook</h3>
+            <p>Peringatan dini jika tanaman mengalami kondisi ekstrem.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <h2>Ingin Coba API Kami?</h2>
+        <p>Klik tombol di bawah untuk menguji respons API Smart Garden.</p>
+        <button class="button" type="button" onclick="cekAPI()">Cek Status API</button>
+        <p id="api-status">Status: Belum dicek</p>
+      </div>
+    </section>
+  </main>
+
+  {% include "includes/footer.html" %}
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
